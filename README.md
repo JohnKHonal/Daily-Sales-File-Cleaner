@@ -1,4 +1,4 @@
-# Project 1: Daily Sales File Cleaner (Bronze, Silver, Gold)
+Daily Sales File Cleaner (Bronze, Silver, Gold)
 
 Take a messy sales file, clean it, and produce a clear daily report.
 
